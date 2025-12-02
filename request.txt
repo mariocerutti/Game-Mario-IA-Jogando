@@ -1,0 +1,7 @@
+
+# biblioteca de jogos usada
+pip install pygame
+
+
+# biblioteca da IA
+pip install neat-python
